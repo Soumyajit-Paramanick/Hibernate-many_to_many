@@ -1,0 +1,14 @@
+create database koddb;
+use koddb;
+create table kodstudent(
+id int auto_increment primary key,
+name varchar(45),
+email varchar(45),
+phone int
+);
+create table course(
+id int auto_increment primary key,
+name varchar(45),
+stu_id int,
+foreign key(stu_id) references kodstudent(id)
+);
